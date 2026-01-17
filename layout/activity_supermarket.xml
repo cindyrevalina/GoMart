@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/btnBackSupermarket"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_back" />
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/ic_keranjang" />
+        </RelativeLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_title"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:layout_marginTop="8dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <include android:id="@+id/menu_sayur" layout="@layout/item_menu_bulat" />
+                <include android:id="@+id/menu_minuman" layout="@layout/item_menu_bulat" />
+                <include android:id="@+id/menu_obat" layout="@layout/item_menu_bulat" />
+                <include android:id="@+id/menu_cemilan" layout="@layout/item_menu_bulat" />
+                <include android:id="@+id/menu_buah" layout="@layout/item_menu_bulat" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/banner_supermarket" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false"
+            android:useDefaultMargins="true"
+            android:layout_marginTop="16dp">
+
+            <include android:id="@+id/produk_1" layout="@layout/item_produk" />
+            <include android:id="@+id/produk_2" layout="@layout/item_produk" />
+            <include android:id="@+id/produk_3" layout="@layout/item_produk"  />
+            <include android:id="@+id/produk_4" layout="@layout/item_produk"  />
+            <include android:id="@+id/produk_5" layout="@layout/item_produk" />
+            <include android:id="@+id/produk_6" layout="@layout/item_produk"  />
+        </GridLayout>
+
+    </LinearLayout>
+</ScrollView>
